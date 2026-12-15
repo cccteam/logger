@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.33](https://github.com/cccteam/logger/compare/v0.1.32...v0.1.33) (2026-12-14)
+
+
+### Code Upgrade
+
+* go =&gt; 1.27.5 ([#165](https://github.com/cccteam/logger/issues/165)) ([18d0c3e](https://github.com/cccteam/logger/commit/18d0c3ef20eb5384f22e6dcfcde7dd8afe589161))
+
 ## [0.1.32](https://github.com/cccteam/logger/compare/v0.1.31...v0.1.32) (2026-11-13)
 
 
